@@ -39,7 +39,7 @@ From the project root:
 make
 ```
 
-he executable will be created as:
+The executable will be created as:
 ./rs_demo
 (On Windows PowerShell: .\rs_demo.exe)
 
