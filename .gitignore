@@ -1,0 +1,82 @@
+############################################
+# Build outputs / artifacts
+############################################
+/build/
+/cmake-build-*/
+/out/
+/bin/
+/lib/
+
+# Make / GCC / Clang
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Common executable names
+rs_demo
+rs_demo.exe
+demo.exe
+test_movie
+test_movie.exe
+rs_tests
+rs_tests.exe
+
+############################################
+# CMake
+############################################
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+install_manifest.txt
+*.cmake
+*.ninja
+.ninja_deps
+.ninja_log
+rules.ninja
+
+############################################
+# Tests 
+############################################
+/tests/
+/test/
+
+############################################
+# IDEs / Editors
+############################################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################################
+# Windows / Visual Studio
+############################################
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.sln
+*.vcxproj*
+*.filters
+*.user
+.vs/
+
+############################################
+# macOS / Linux misc
+############################################
+.DS_Store
+Thumbs.db
+
+############################################
+# Logs
+############################################
+*.log
